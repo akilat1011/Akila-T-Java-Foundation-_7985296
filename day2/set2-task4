@@ -1,0 +1,64 @@
+package com.hexaware;
+import java.util.Scanner;
+public class InsuranceClaimSlidingWindow {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number of days: ");
+        int n = sc.nextInt();
+
+        int[] claims = new int[n];
+
+        System.out.println("Enter number of claims for each day:");
+
+        for (int i = 0; i < n; i++) {
+            claims[i] = sc.nextInt();
+        }
+
+        int maxLength = 0;
+        int currentLength = 0;
+        int start = -1;
+        int maxStart = -1;
+
+        for (int i = 0; i < n; i++) {
+
+            if (claims[i] > 100) {
+
+                if (currentLength == 0) {
+                    start = i;
+                }
+
+                currentLength++;
+
+                if (currentLength > maxLength) {
+                    maxLength = currentLength;
+                    maxStart = start;
+                }
+
+            } else {
+                currentLength = 0;
+            }
+        }
+
+        System.out.println("Longest consecutive days: " + maxLength);
+
+        if (maxLength > 0) {
+            System.out.println("Starting day: " + (maxStart + 1));
+            System.out.println("Ending day: " + (maxStart + maxLength));
+        } else {
+            System.out.println("No consecutive days with claims exceeding 100.");
+        }
+
+        sc.close();
+    }
+}
+OUTPUT:
+Enter number of days: 8
+Enter number of claims for each day:
+80 120 150 130 90 110 140 160
+
+Longest consecutive days: 3
+Starting day: 2
+Ending day: 4
