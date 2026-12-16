@@ -1,0 +1,42 @@
+package com.hexaware;
+import java.util.Scanner;
+public class HubCodePalindrome {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter route description: ");
+        String route = sc.nextLine();
+
+        String cleaned = route.replaceAll("[^a-zA-Z0-9]", "")
+                              .toLowerCase();
+
+        int left = 0;
+        int right = cleaned.length() - 1;
+
+        boolean isPalindrome = true;
+
+        while (left < right) {
+
+            if (cleaned.charAt(left) != cleaned.charAt(right)) {
+                isPalindrome = false;
+                break;
+            }
+
+            left++;
+            right--;
+        }
+
+        if (isPalindrome) {
+            System.out.println("Route description is a palindrome.");
+        } else {
+            System.out.println("Route description is not a palindrome.");
+        }
+
+        sc.close();
+    }
+}
+OUTPUT:
+Enter route description: HUB01-ABC-10BUH
+Route description is a palindrome.
