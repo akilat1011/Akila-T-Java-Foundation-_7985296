@@ -1,0 +1,71 @@
+package com.hexaware;
+import java.util.*;
+public class ParcelTracking {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        HashMap<String, String> parcelMap = new HashMap<>();
+        HashSet<String> scannedParcels = new HashSet<>();
+
+        System.out.print("Enter number of parcels: ");
+        int n = sc.nextInt();
+        sc.nextLine();
+
+        for (int i = 1; i <= n; i++) {
+
+            System.out.print("Enter tracking number: ");
+            String tracking = sc.nextLine();
+
+            System.out.print("Enter hub code: ");
+            String hub = sc.nextLine();
+
+            parcelMap.put(tracking, hub);
+
+            String scanKey = tracking + "-" + hub;
+
+            if (!scannedParcels.add(scanKey)) {
+                System.out.println("Duplicate scan detected for parcel " + tracking + " at hub " + hub);
+            } else {
+                System.out.println("Parcel scanned successfully.");
+            }
+        }
+
+        System.out.println("\nParcel Tracking Details:");
+
+        for (Map.Entry<String, String> entry : parcelMap.entrySet()) {
+            System.out.println("Tracking Number: " + entry.getKey()
+                    + ", Hub Code: " + entry.getValue());
+        }
+
+        sc.close();
+    }
+}
+OUTPUT:
+Enter number of parcels: 5
+
+Enter tracking number: TR101
+Enter hub code: HUB01
+Parcel scanned successfully.
+
+Enter tracking number: TR102
+Enter hub code: HUB02
+Parcel scanned successfully.
+
+Enter tracking number: TR101
+Enter hub code: HUB01
+Duplicate scan detected for parcel TR101 at hub HUB01
+
+Enter tracking number: TR103
+Enter hub code: HUB01
+Parcel scanned successfully.
+
+Enter tracking number: TR102
+Enter hub code: HUB03
+Parcel scanned successfully.
+
+Parcel Tracking Details:
+Tracking Number: TR101, Hub Code: HUB01
+Tracking Number: TR102, Hub Code: HUB03
+Tracking Number: TR103, Hub Code: HUB01
