@@ -6,7 +6,6 @@ class CustomReviewQueue {
     int rear;
     int size;
     int capacity;
-
     public CustomReviewQueue(int capacity) {
         this.capacity = capacity;
         queue = new String[capacity];
