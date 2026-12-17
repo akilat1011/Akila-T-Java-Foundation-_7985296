@@ -136,3 +136,7 @@ Execution Time: 9597600 ns
 HashMap grouping: Average O(1) lookup
 Overall time: O(n^2) worst case within a matching group
 Space Complexity: O(n)
+
+EXPLANATION:
+Based on the execution results, the program identified one duplicate bank posting between TXN101 and TXN103. Both transactions have the same Account Number (ACC1001), Amount (500), and Merchant (Amazon), with a time difference of only 45 seconds, which is within the 60-second limit.
+The program uses a HashMap to group transactions based on Account Number, Amount, and Merchant, then compares their timestamps to detect duplicates within 60 seconds. This approach efficiently groups matching transactions, with an overall worst-case time complexity of O(n²) and space complexity of O(n)
