@@ -203,3 +203,7 @@ Worst Case: O(n log n)
 Space Complexity: O(n)
 
 Both algorithms are stable.
+    
+EXPLANATION:
+Based on the comparison results, Merge Sort performed better than Insertion Sort. Insertion Sort took 109700 ns, while Merge Sort took only 16900 ns to sort the bank transactions by posting date in ascending order. Both algorithms produced the same sorted output, maintaining the original order of transactions with identical posting dates.
+Merge Sort is more efficient for larger datasets because it divides the data into smaller parts, sorts them, and merges them, whereas Insertion Sort shifts elements one by one to place them in the correct position. Therefore, Merge Sort is more suitable for sorting large bank transaction records.
