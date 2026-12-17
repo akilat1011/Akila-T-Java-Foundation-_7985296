@@ -182,7 +182,7 @@ Built-in Stack: Uses Java Stack collection.
 Custom Queue: Uses circular array and manual enqueue/dequeue.
 Built-in Queue: Uses Java Queue with LinkedList.
 
-Both implementations follow:
-Stack -> LIFO (Last In, First Out)
-Queue -> FIFO (First In, First Out)
+EXPLANATION:
+The program successfully demonstrates both Custom and Built-in Stack and Queue implementations. In Stack, the last inserted order edit (ORD103) is removed first, followed by ORD102, following the LIFO principle. In Queue, orders are dispatched in the same insertion order (ORD101, ORD102, ORD103), following the FIFO principle.
+The Custom Stack uses an array with manual push and pop operations, while the Built-in Stack uses Java's Stack collection. Similarly, the Custom Queue uses a circular array with enqueue and dequeue operations, whereas the Built-in Queue uses Java's Queue interface with LinkedList. Both implementations produce the same output and demonstrate LIFO and FIFO operations successfully.
 
