@@ -11,7 +11,6 @@ class SKUNode {
         this.next = null;
     }
 }
-
 class CustomSKUHashTable {
     SKUNode[] table;
     int size;
