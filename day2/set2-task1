@@ -10,7 +10,6 @@ class Node {
         left = right = null;
     }
 }
-
 public class InsuranceClaimsBST {
 
     Node root;
