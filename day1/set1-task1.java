@@ -1,7 +1,6 @@
 package com.hexaware;
 import java.io.*;
 import java.util.*;
-
 class Order {
 
     String orderId;
@@ -27,9 +26,6 @@ class Order {
 }
 
 public class OrderSearch {
-
-   
-
     static ArrayList<Order> loadOrders(String filename) {
 
         ArrayList<Order> orders = new ArrayList<>();
@@ -99,9 +95,6 @@ public class OrderSearch {
         return orders;
     }
 
-
-   
-
     static Order linearSearch(ArrayList<Order> orders,
                               String targetId) {
 
@@ -114,9 +107,6 @@ public class OrderSearch {
 
         return null;
     }
-
-
-  
 
     static Order binarySearch(ArrayList<Order> orders,
                               String targetId) {
@@ -146,9 +136,6 @@ public class OrderSearch {
 
         return null;
     }
-
-
-
 
     public static void main(String[] args) {
 
@@ -180,8 +167,6 @@ public class OrderSearch {
 
         String targetId = sc.nextLine().trim();
 
-      
-
         long start = System.nanoTime();
 
         Order linearResult =
@@ -190,9 +175,6 @@ public class OrderSearch {
         long linearTime =
             System.nanoTime() - start;
 
-
-     
-
         long binaryStart = System.nanoTime();
 
         Order binaryResult =
@@ -200,9 +182,6 @@ public class OrderSearch {
 
         long binaryTime =
             System.nanoTime() - binaryStart;
-
-
-     
 
         System.out.println("\n--- LINEAR SEARCH ---");
 
@@ -216,8 +195,6 @@ public class OrderSearch {
             "Execution Time: " + linearTime + " ns"
         );
 
-
-
         System.out.println("\n--- BINARY SEARCH ---");
 
         if (binaryResult != null) {
@@ -225,13 +202,9 @@ public class OrderSearch {
         } else {
             System.out.println("Order not found!");
         }
-
         System.out.println(
             "Execution Time: " + binaryTime + " ns"
         );
-
-
-      
 
         System.out.println("\n--- PERFORMANCE COMPARISON ---");
 
@@ -283,4 +256,9 @@ Binary Search: O(log n)
 Linear Search Time: 66900 ns
 Binary Search Time: 9500 ns
 Binary Search is faster in this run.
+
+EXPLANATION:
+Based on the comparison results, binary search performed better than linear search. Linear search took 66,900 ns, while binary search took only 9,500 ns. Both searches returned "Order not found" because the given Order ID (ORD1025) was not present in the CSV file.
+Binary search is faster for large, sorted datasets because it eliminates half of the remaining elements in each iteration, whereas linear search checks elements one by one.
+
 
