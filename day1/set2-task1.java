@@ -131,3 +131,7 @@ Linear Search:
 Best Case: O(1)
 Average Case: O(n)
 Worst Case: O(n)
+
+EXPLANATION:
+Based on the comparison results, Binary Search performed better than Linear Search. Binary Search required only 16 comparisons, whereas Linear Search required 100,000 comparisons to confirm that Transaction ID 15000 was not present in the dataset.
+Binary Search is more efficient for large, sorted datasets because it eliminates half of the remaining elements in each iteration, whereas Linear Search checks each element one by one. Therefore, Binary Search is more suitable for searching large transaction records.
