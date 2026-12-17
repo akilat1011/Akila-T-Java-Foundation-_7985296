@@ -147,3 +147,7 @@ Execution Time: 16836300 ns
 --- COMPLEXITY ANALYSIS ---
 Time Complexity: O(n) average
 Space Complexity: O(n)
+
+EXPLANATION:
+Based on the execution results, the program loaded 5 valid orders from the CSV file. No duplicate orders were found. Order ID ORD1005 had an invalid date format, so it was skipped during duplicate detection.
+The program uses a HashSet to identify duplicates by comparing Customer ID, Order Amount, and Order Creation Date and Time up to the minute. HashSet provides efficient duplicate detection with an average time complexity of O(n) and space complexity of O(n).
