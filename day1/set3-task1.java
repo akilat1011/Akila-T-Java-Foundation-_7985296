@@ -115,4 +115,8 @@ Linear Search checks records one by one.
 Binary Search repeatedly divides the search range into half.
 Binary Search is efficient for sorted patient records.
 
+EXPLANATION:
+Based on the execution results, the program searched 1,000 patient IDs among 20,000 sorted patient records. Linear Search took 5,707,300 nanoseconds, whereas Binary Search took only 313,600 nanoseconds. Therefore, Binary Search was significantly faster.
+Linear Search checks patient records one by one, while Binary Search repeatedly divides the search range into half to find the target. Since the patient IDs are already sorted, Binary Search is more efficient, with O(log n) time complexity compared to Linear Search's O(n).
+
 
