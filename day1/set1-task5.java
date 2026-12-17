@@ -4,9 +4,7 @@ public class RefundCalculator {
     public static void greedyRefund(int amount, int[] denominations) {
 
         System.out.println("\n===== GREEDY APPROACH =====");
-
         int count = 0;
-
         System.out.println("Refund Amount: " + amount);
 
         for (int coin : denominations) {
@@ -148,3 +146,7 @@ Minimum notes/coins (DP): 2
 Denominations used:
 3
 3
+
+EXPLANATION:
+Based on the comparison results, both Greedy and Dynamic Programming approaches produced the same minimum number of 5 notes/coins for the refund amount of 93. However, for the refund amount of 6 with denominations 4, 3, and 1, Greedy required 3 coins (4+1+1), whereas Dynamic Programming required only 2 coins (3+3).
+Dynamic Programming performs better in cases where the Greedy approach fails because it considers different combinations to find the minimum number of coins, whereas Greedy always selects the largest possible denomination first. Therefore, Dynamic Programming provides the optimal solution even when Greedy does not.
