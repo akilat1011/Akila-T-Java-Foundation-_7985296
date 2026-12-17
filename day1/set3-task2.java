@@ -201,3 +201,7 @@ Enter details for appointment 5
 Appointment ID: 105
 Urgency Level (1-5): 3
 Arrival Time (HHMM): 0800
+
+EXPLANATION:
+The program sorts five hospital appointments based on urgency level and arrival time. Appointments with higher urgency are given priority, and if two appointments have the same urgency, the one that arrived earlier is placed first.
+The program compares Selection Sort and Quick Sort using the same appointment records. Selection Sort repeatedly selects the highest-priority appointment and places it in the correct position, whereas Quick Sort uses a pivot to divide and sort the appointments. Both methods produce the same sorted order. Selection Sort has O(n²) time complexity, while Quick Sort has an average time complexity of O(n log n) and worst-case O(n²).
