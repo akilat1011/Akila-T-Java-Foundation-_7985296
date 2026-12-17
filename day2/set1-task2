@@ -14,7 +14,6 @@ class SKUNode {
 class CustomSKUHashTable {
     SKUNode[] table;
     int size;
-
     CustomSKUHashTable(int size) {
         this.size = size;
         table = new SKUNode[size];
