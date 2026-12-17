@@ -1,6 +1,5 @@
 package com.hexaware;
 import java.util.*;
-
 public class InsuranceClaimGraph {
 
     private Map<String, List<String>> graph = new HashMap<>();
