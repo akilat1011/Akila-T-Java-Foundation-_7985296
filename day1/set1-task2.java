@@ -351,3 +351,7 @@ Bubble Sort: O(n^2)
 Merge Sort: O(n log n)
 Built-in Sort: O(n log n) worst case
 
+EXPLANATION:
+Based on the comparison results, Merge Sort performed better than Bubble Sort. Bubble Sort took 6400 ns, while Merge Sort took only 5100 ns. Both algorithms produced the same sorted output, arranging orders in descending order based on the amount.
+Merge Sort is more efficient for large datasets because it divides the data into smaller parts, sorts them, and merges them, whereas Bubble Sort repeatedly compares and swaps adjacent elements. Built-in Sort also produced the same result but took 2415500 ns in this particular execution
+
