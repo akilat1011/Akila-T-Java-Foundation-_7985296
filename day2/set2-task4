@@ -10,7 +10,6 @@ public class InsuranceClaimSlidingWindow {
         int n = sc.nextInt();
 
         int[] claims = new int[n];
-
         System.out.println("Enter number of claims for each day:");
 
         for (int i = 0; i < n; i++) {
