@@ -3,7 +3,6 @@ import java.util.*;
 public class ParcelTracking {
 
     public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
 
         HashMap<String, String> parcelMap = new HashMap<>();
