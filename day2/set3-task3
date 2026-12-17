@@ -11,7 +11,6 @@ public class LogisticsGraph {
         graph.get(source).add(destination);
         graph.get(destination).add(source);
     }
-
     void bfs(int start, int end) {
 
         Queue<Integer> queue = new LinkedList<>();
