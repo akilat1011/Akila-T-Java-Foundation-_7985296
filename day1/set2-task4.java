@@ -155,3 +155,7 @@ Stack Push: O(1)
 Stack Pop: O(1)
 Space Complexity: O(n)
 
+EXPLANATION:
+Based on the execution results, the program successfully added and processed three transactions in the Manual Review Queue. The transactions were reviewed in the same order they were added (TXN101, TXN102, TXN103), following the FIFO (First In, First Out) principle. The Adjustment Stack recorded three adjustments and reversed them in the opposite order (TXN203, TXN202, TXN201), following the LIFO (Last In, First Out) principle.
+The program uses a custom circular queue for manual reviews and an array-based stack for reversing adjustments. Both operations — enqueue, dequeue, push, and pop — have O(1) time complexity, with O(n) space complexity.
+
