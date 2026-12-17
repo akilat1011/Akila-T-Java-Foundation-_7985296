@@ -95,3 +95,7 @@ Appointment Slot (HH:MM): 09:00
 
 Patient ID: P103
 Appointment Slot (HH:MM): 11:00
+
+EXPLANATION:
+Based on the input, the program detects a double booking for Patient ID P101 at 09:00, because the same patient has already booked the same appointment slot. The other appointments are added successfully because they have different patient IDs or time slots.
+The program uses a HashSet to store unique combinations of Patient ID and Appointment Slot. It uses equals() and hashCode() to identify duplicate appointments efficiently. The average lookup time complexity is O(1), overall average time complexity is O(n), and space complexity is O(n).
