@@ -5,7 +5,6 @@ public class MicroserviceDeployment {
     static class Graph {
         int vertices;
         ArrayList<Integer>[] adj;
-
         Graph(int vertices) {
             this.vertices = vertices;
             adj = new ArrayList[vertices];
