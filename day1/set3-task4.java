@@ -195,3 +195,7 @@ P202 added to recent history.
 
 Enter your choice: 5
 Recently viewed patient: P202
+
+EXPLANATION:
+Based on the execution results, the program successfully added patients P101 and P102 to the token queue. Patient P101 was served first, following the FIFO (First In, First Out) principle. Patients P201 and P202 were added to the recent history stack, and P202 was displayed first because it was the most recently added, following the LIFO (Last In, First Out) principle.
+The program uses a custom circular queue to manage patient tokens and an array-based stack to maintain patient history. Both queue operations (enqueue and dequeue) and stack operations (push and pop) have O(1) time complexity, with O(n) space complexity
