@@ -114,3 +114,7 @@ Brute Force: O(n)
 
 Both methods produce the same result.
 
+EXPLANATION:
+Based on the execution results, both Divide and Conquer and Brute Force methods successfully identified the lowest transaction amount as 100.0 and the highest transaction amount as 3000.0 from the six transactions. Both methods produce the same result.
+The Divide and Conquer method divides the array into smaller parts, finds the minimum and maximum in each part, and combines the results. The Brute Force method checks each transaction amount one by one. Both methods have O(n) time complexity and O(n) space complexity for Divide and Conquer due to recursion, while Brute Force uses O(1) extra space.
+
