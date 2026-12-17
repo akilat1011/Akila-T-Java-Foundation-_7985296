@@ -14,7 +14,6 @@ public class MicroserviceDeployment {
                 adj[i] = new ArrayList<>();
             }
         }
-
         void addEdge(int from, int to) {
             adj[from].add(to);
         }
