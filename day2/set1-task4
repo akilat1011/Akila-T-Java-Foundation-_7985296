@@ -14,9 +14,7 @@ public class PeakTrafficAnalysis {
             System.out.print("Hour " + i + ": ");
             requests[i] = sc.nextInt();
         }
-
         int windowSize = 3;
-
         int currentSum = 0;
 
         for (int i = 0; i < windowSize; i++) {
