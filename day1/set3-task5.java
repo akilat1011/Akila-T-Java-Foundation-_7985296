@@ -224,3 +224,7 @@ Complexity Comparison
 Dynamic Programming: O(n log n)
 Greedy Approach: O(n log n)
 Both methods find the maximum number of appointments.
+
+EXPLANATION:
+Based on the execution results, both Dynamic Programming and Greedy methods successfully selected 3 non-overlapping appointments: 101, 103, and 104. These appointments are scheduled without any time conflicts, allowing the doctor to attend the maximum number of patients.
+The Dynamic Programming method sorts appointments by ending time, checks previous compatible appointments, and selects the maximum possible combination. The Greedy method selects the appointment that finishes earliest and then chooses the next compatible appointment. Both methods produce the same maximum count of 3. Their time complexity is O(n log n), including sorting and the required processing.
