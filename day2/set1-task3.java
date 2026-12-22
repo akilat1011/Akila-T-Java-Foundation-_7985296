@@ -152,3 +152,7 @@ No circular dependency found.
 
 Testing Circular Dependency:
 Circular dependency detected!
+
+EXPLANATION:
+Based on the execution results, the program successfully determines the deployment order of six microservices: Cart, Pricing, Inventory, Payment, Shipping, and Notification. BFS (Breadth-First Search) generates a valid deployment order based on service dependencies. DFS (Depth-First Search) confirms that the original graph has no circular dependency. When a separate graph with a circular dependency is tested, the program successfully detects the cycle.
+The program uses a Graph data structure to represent microservice dependencies. BFS uses indegree values and a queue to determine the deployment sequence, while DFS uses recursion to detect circular dependencies. Both algorithms have O(V + E) time complexity, where V represents vertices and E represents edges
