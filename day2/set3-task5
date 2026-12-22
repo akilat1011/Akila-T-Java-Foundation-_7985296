@@ -39,3 +39,8 @@ public class HubCodePalindrome {
 OUTPUT:
 Enter route description: HUB01-ABC-10BUH
 Route description is a palindrome.
+
+EXPLANATION:
+
+Based on the execution results, the program successfully verifies whether the given route description HUB01-ABC-10BUH is a palindrome. It removes special characters, converts the remaining text to lowercase, and compares characters from both ends. Since the characters match in reverse order, the program confirms that the route description is a palindrome.
+The program uses the Two-Pointer technique, where one pointer starts from the beginning and the other from the end of the cleaned string. The time complexity is O(n) and space complexity is O(n) for storing the cleaned string.
