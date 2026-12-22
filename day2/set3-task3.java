@@ -117,3 +117,8 @@ Shortest Route: [1, 2, 4, 8]
 Minimum Hops: 3
 
 Hubs reachable from central depot: 1 2 4 8 5 9 3 6 10 7
+
+EXPLANATION:
+
+Based on the execution results, the program successfully represents the logistics network using a Graph data structure with an adjacency list. BFS (Breadth-First Search) finds the shortest route from Hub 1 to Hub 8 as 1 → 2 → 4 → 8, requiring a minimum of 3 hops. DFS (Depth-First Search) visits all 10 hubs reachable from the central depot (Hub 1).
+The program uses BFS to find the shortest route by exploring neighboring hubs level by level and DFS to traverse all connected hubs using recursion. Both algorithms have O(V + E) time complexity, where V represents the number of hubs (vertices) and E represents the connections (edges)
