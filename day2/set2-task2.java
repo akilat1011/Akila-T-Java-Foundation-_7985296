@@ -89,3 +89,7 @@ Enter details for claim 5:
 Policy Number: XYZ789
 Incident Date: 2026-12-03
 Claim added successfully.
+
+EXPLANATION:
+Based on the execution results, the program successfully identifies duplicate insurance claims using the Policy Number and Incident Date. Out of five claims entered, three unique claims are added successfully, while two duplicate claims are detected. The program identifies duplicates even when policy numbers have different letter cases or extra spaces (POL123 and pol123, ABC456 and ABC 456).
+The program uses a HashSet to store unique claim records. It uses equals() and hashCode() methods to compare normalized policy numbers and incident dates, ensuring duplicate claims are detected accurately. The average time complexity is O(1) per insertion, overall average time complexity is O(n), and space complexity is O(n).
