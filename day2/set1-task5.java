@@ -129,3 +129,7 @@ Tablet - Sales: 450
 Speaker - Sales: 400
 Printer - Sales: 350
 
+EXPLANATION:
+Based on the execution results, the program successfully identified the top 10 products based on sales from the 12 products entered. Smartwatch achieved the highest sales of 1000, followed by Mobile (900) and Camera (800). Keyboard and Mouse were excluded because they had the lowest sales.
+The program uses a Min Heap (PriorityQueue) to maintain the top 10 products. Whenever more than 10 products are added, the product with the lowest sales is removed. Finally, the remaining products are displayed in descending order of sales. The time complexity is O(n log 10) and space complexity is O(10).
+
