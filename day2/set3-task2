@@ -68,3 +68,8 @@ Parcel Tracking Details:
 Tracking Number: TR101, Hub Code: HUB01
 Tracking Number: TR102, Hub Code: HUB03
 Tracking Number: TR103, Hub Code: HUB01
+
+EXPLANATION:
+
+Based on the execution results, the program successfully tracks five parcel scanning entries using tracking numbers and hub codes. It detects a duplicate scan for parcel TR101 at HUB01 and displays a warning. The final tracking details show three unique tracking numbers (TR101, TR102, TR103) with their latest hub codes. For TR102, HUB03 replaces the previously stored HUB02 because the HashMap updates the value for an existing key.
+The program uses a HashMap to store parcel tracking numbers and their corresponding hub codes, and a HashSet to detect duplicate scans based on the combination of tracking number and hub code. Both provide average O(1) lookup and insertion time complexity, with O(n) space complexity.
