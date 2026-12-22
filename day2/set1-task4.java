@@ -85,3 +85,8 @@ Total requests: 2550
 
 Time Complexity: O(n)
 Space Complexity: O(n)
+
+EXPLANATION:
+
+Based on the execution results, the program successfully analyzed the request traffic for 24 hours and identified the busiest 3-hour window as Hour 15 to Hour 17, with a maximum of 2550 requests (800 + 850 + 900).
+The program uses the Sliding Window technique to calculate the sum of requests for every consecutive 3-hour window. Instead of calculating each window from scratch, it adds the new hour's requests and removes the previous hour's requests, making the calculation efficient. The time complexity is O(n) and space complexity is O(n) for storing the 24-hour request data
