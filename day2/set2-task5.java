@@ -66,3 +66,7 @@ Enter sorted claim IDs for Region 2:
 
 Merged Sorted Claim IDs:
 101 102 103 104 105 106 107 108 109
+
+EXPLANATION:
+Based on the execution results, the program successfully merges two sorted arrays of insurance claim IDs from Region 1 and Region 2 into a single sorted array. Region 1 contains five claims and Region 2 contains four claims. The final merged array contains all nine claim IDs in ascending order, from 101 to 109.
+The program uses the Two-Pointer technique to compare elements from both arrays and insert the smaller value into the merged array. Once one array is completely processed, the remaining elements of the other array are copied. The time complexity is O(n1 + n2) and space complexity is O(n1 + n2).
