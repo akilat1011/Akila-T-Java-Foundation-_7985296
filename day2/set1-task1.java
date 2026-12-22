@@ -127,3 +127,30 @@ public class ProductCategoryBST {
         sc.close();
     }
 }
+OUTPUT:
+15 Product Categories Inserted Successfully.
+
+Inorder Traversal:
+Accessories Beauty Books Clothing Electronics
+Footwear Furniture Groceries Home Jewellery
+Kitchen Laptops Mobiles Sports Toys
+
+Preorder Traversal:
+Electronics Clothing Books Beauty Accessories
+Home Furniture Footwear Groceries Jewellery
+Kitchen Sports Mobiles Laptops Toys
+
+Postorder Traversal:
+Accessories Beauty Books Footwear Groceries
+Furniture Kitchen Jewellery Home Clothing
+Laptops Mobiles Toys Sports Electronics
+
+Enter category to search: Mobiles
+Mobiles category found.
+
+
+EXPLANATION:
+Based on the execution results, the program successfully inserted 15 product categories into a Binary Search Tree (BST). The Inorder Traversal displays the categories in alphabetical order, while Preorder and Postorder display them in different traversal sequences. The search operation successfully finds the Mobiles category.
+The program uses a Binary Search Tree to organize and search product categories efficiently. It places smaller category names on the left and larger names on the right. The average time complexity for insertion and searching is O(log n), with a worst-case complexity of O(n)
+
+
