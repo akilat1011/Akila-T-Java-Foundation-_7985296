@@ -112,3 +112,7 @@ Enter destination stage: Settlement
 Shortest Path: Registration -> Assessment -> Surveyor -> Settlement
 
 Loop detected in approval process.
+
+EXPLANATION:
+Based on the execution results, the program successfully finds the shortest path in the insurance claim approval process from Registration to Settlement through Assessment and Surveyor. BFS (Breadth-First Search) identifies the shortest path using a queue. The program also detects a circular dependency in the approval process because Assessment points back to Registration.
+The program uses a Graph data structure to represent the different insurance claim stages and their connections. BFS is used to find the shortest path, while DFS (Depth-First Search) is used to detect cycles using visited nodes and a recursion stack. Both algorithms have O(V + E) time complexity, where V represents vertices and E represents edges.
