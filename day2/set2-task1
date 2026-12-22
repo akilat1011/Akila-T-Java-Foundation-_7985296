@@ -120,3 +120,8 @@ Postorder Traversal:
 
 Enter claim ID to search: 40
 Claim ID 40 found.
+
+EXPLANATION:
+
+Based on the execution results, the program successfully inserted six insurance claim IDs (50, 30, 70, 20, 40, 60) into a Binary Search Tree (BST). The Inorder Traversal displays the claim IDs in ascending order, while Preorder and Postorder display them in different traversal sequences. The search operation successfully finds Claim ID 40.
+The program uses a Binary Search Tree to organize insurance claim IDs and perform efficient searching. Smaller claim IDs are stored in the left subtree, and larger claim IDs are stored in the right subtree. The average time complexity for insertion and searching is O(log n), with a worst-case complexity of O(n).
