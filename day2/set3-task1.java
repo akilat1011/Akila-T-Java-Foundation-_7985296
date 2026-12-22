@@ -107,3 +107,8 @@ Height of BST: 3
 
 Enter hub code to search: 40
 Hub code 40 found.
+
+EXPLANATION:
+
+Based on the execution results, the program successfully inserts six logistics hub codes into a Binary Search Tree (BST). The Inorder Traversal displays the hub codes in ascending order (20, 30, 40, 50, 60, 70). The height of the BST is calculated as 3, indicating the maximum number of levels in the tree. The search operation also successfully finds hub code 40.
+The program uses a Binary Search Tree to organize logistics hub codes, perform searching, and calculate tree height. Smaller hub codes are stored in the left subtree, while larger codes are stored in the right subtree. The average time complexity for insertion and searching is O(log n), with a worst-case complexity of O(n). Height calculation takes O(n) time.
