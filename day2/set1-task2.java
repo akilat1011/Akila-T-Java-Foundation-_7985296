@@ -148,3 +148,7 @@ Custom Hash Table Average Lookup: O(1)
 Custom Hash Table Worst Lookup: O(n)
 Built-in HashMap Average Lookup: O(1)
 
+EXPLANATION:
+Based on the execution results, the program successfully demonstrates a custom Hash Table using Separate Chaining to handle collisions. SKU101, SKU111, and SKU121 are stored in the same bucket (Bucket 4), and the linked list manages these collisions. The search operation successfully retrieves Laptop for SKU101.
+The program also compares the custom Hash Table with Java's built-in HashMap using 1,000 lookup operations. The built-in HashMap successfully retrieves Product99999 for SKU99999. Both data structures provide an average lookup time complexity of O(1), while the custom Hash Table has a worst-case complexity of O(n). Actual execution times depend on the system and runtime conditions.
+
