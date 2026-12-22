@@ -61,3 +61,7 @@ Enter number of claims for each day:
 Longest consecutive days: 3
 Starting day: 2
 Ending day: 4
+
+EXPLANATION:
+Based on the execution results, the program successfully identifies the longest consecutive period with more than 100 insurance claims per day. Out of 8 days, the longest consecutive period is 3 days, starting from Day 2 and ending on Day 4, with claim counts of 120, 150, and 130.
+The program uses the Sliding Window technique to track consecutive days where claims exceed 100. It increases the current count when the condition is satisfied and resets it when the claim count is 100 or below. The time complexity is O(n) and space complexity is O(n) for storing the daily claim records.
