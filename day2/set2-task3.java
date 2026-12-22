@@ -9,7 +9,6 @@ public class InsuranceClaimGraph {
         graph.putIfAbsent(destination, new ArrayList<>());
         graph.get(source).add(destination);
     }
-
     void bfs(String start, String end) {
         Queue<String> queue = new LinkedList<>();
         Map<String, String> parent = new HashMap<>();
