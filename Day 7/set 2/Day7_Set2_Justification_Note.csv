@@ -1,0 +1,11 @@
+﻿Question,Join / subquery choice,Reason
+1. Loans overdue by more than three instalments,INNER JOIN customers and branches,The report needs customer and branch details for each qualifying loan. INNER JOIN returns loans with valid matching customer and branch records.
+2. Customers with loans in more than one branch,INNER JOIN + GROUP BY + HAVING,Only customers with loans are relevant. GROUP BY gathers each customer's loans and HAVING filters customers linked to more than one distinct branch.
+3. Guarantors who are also borrowers,Multiple INNER JOINs (customers joined twice),The customers table is used once for the guarantor and once for the borrower. A further join to loans confirms that the guarantor has a loan of their own.
+4. Branches with no loans,LEFT JOIN,"All branches must remain in the result, including branches without a matching loan. NULL in the loan key identifies branches with no loans."
+5. Exposure above branch average (uncorrelated),Derived table / uncorrelated subquery,"The derived table calculates average outstanding exposure for every branch once as a result set, then joins that result to loans for comparison."
+6. Exposure above branch average (correlated),Correlated subquery,"The inner query refers to the current outer loan's branch_id, so it calculates the average for that particular branch."
+7. Loan but no repayment in last 60 days,NOT EXISTS,NOT EXISTS checks that no recent repayment row is present for the loan. It avoids the NULL-related pitfall that can make NOT IN return unexpected results.
+8. Branch maximum above average of branch maximums,Nested subquery,"The innermost query finds the maximum principal amount for each branch. The next level averages those maxima, and the outer query compares each branch maximum with that average."
+9. Outstanding exposure by branch,LEFT JOIN + GROUP BY,LEFT JOIN retains branches with no loans; aggregation calculates loan count and total outstanding amount per branch.
+10. Repayment summary per loan,INNER JOIN customers and LEFT JOIN repayments,"A customer is required for each loan, while LEFT JOIN keeps loans even when no repayment record exists. COALESCE displays zero instead of NULL."
