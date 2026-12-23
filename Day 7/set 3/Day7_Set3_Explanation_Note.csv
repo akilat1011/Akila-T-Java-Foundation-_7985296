@@ -1,0 +1,15 @@
+﻿Question / requirement,Approach,Explanation
+1. Products with return rate above 10%,JOIN + LEFT JOIN + GROUP BY + HAVING,Aggregate sold and returned quantities per product. LEFT JOIN retains products with no returns; HAVING filters the calculated return rate.
+2. Customers with returns but no refund,LEFT JOIN + IS NULL,LEFT JOIN keeps return records even when no refund exists; a NULL refund_id identifies returns without refunds.
+3. Stores with highest refund value,Nested aggregate subquery,"Calculate refund totals per store, then compare each store total with the maximum store total."
+4. Employees and managers,Self LEFT JOIN,The employees table is joined to itself using manager_id; LEFT JOIN keeps employees who have no manager.
+5. Stores with no returns,NOT EXISTS,Checks that no matching sale item and return exists for the store.
+6. Monthly refund totals,GROUP BY with DATE_FORMAT,Groups refund records by calendar month and sums the refund amount.
+7. Return and refund totals by category,LEFT JOIN + GROUP BY,Preserves categories/products even when they have no return or refund; aggregates return count and refund amount.
+8. Customers with multiple returned items,INNER JOIN + GROUP BY + HAVING,"Connects customers to their returns, then filters grouped customers with more than one return."
+9. Return details,INNER JOIN chain,"All related product, customer and store records are required to display a complete return detail row."
+10. Refund above regional average,Correlated subquery,"The subquery calculates the average refund for the current store's region, then compares the current refund amount."
+NOT IN NULL pitfall,NOT IN compared with NOT EXISTS,A NULL in a NOT IN subquery can make comparisons UNKNOWN and return no rows. NOT EXISTS checks matching rows and avoids this NULL pitfall.
+ANY and ALL,Correlated subqueries,ANY means greater than at least one refund in another store in the same region; ALL means greater than every such refund.
+Nested subqueries,Two nested aggregate queries,One compares store refund totals with the average store total; the other compares product return counts with the average product return count.
+100x data volume,"Indexes, EXPLAIN, aggregation and pagination","Index join/filter columns, inspect plans, reduce intermediate rows, maintain statistics, paginate detail reports and consider summary tables for recurring aggregates."
