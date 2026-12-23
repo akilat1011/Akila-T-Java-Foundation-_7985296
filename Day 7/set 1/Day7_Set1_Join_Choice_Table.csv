@@ -1,0 +1,11 @@
+﻿Question,Join type,Why this join was chosen
+1. Delayed shipments with carrier names,INNER JOIN,Only shipments with a matching carrier are relevant; unmatched rows should not appear.
+2. Hubs with no outbound shipments,LEFT JOIN,"Keeps every hub, including hubs with no matching outbound shipment; NULL identifies no match."
+3. Employees and supervisors,SELF JOIN (LEFT JOIN),The employees table is joined to itself to match each employee's supervisor; LEFT JOIN keeps top-level employees.
+4. All customers and shipment details,RIGHT JOIN,"Keeps every customer from the right-side customers table, even if the customer has no shipment."
+5. Customers who shipped to every hub,NOT EXISTS (nested),Checks that there is no hub for which the customer lacks a shipment; this expresses the 'every hub' condition.
+6. Carriers above overall average delay,INNER JOIN + IN + scalar subquery,INNER JOIN connects carriers to completed shipments; IN limits the set to carriers with completed shipments; the scalar subquery supplies the overall average.
+7. Customers with at least one shipment,EXISTS,Tests whether a matching shipment exists without needing shipment columns or duplicate customer rows.
+8. Shipment cost greater than ANY carrier-2 cost,ANY subquery,ANY is used because the shipment only needs to exceed at least one value returned by the subquery.
+9. Shipment cost greater than ALL carrier-2 costs,ALL subquery,ALL is used because the shipment must exceed every value returned by the subquery.
+10. Second-highest shipping cost per hub,JOIN + nested correlated subquery,The correlated subquery counts distinct higher costs for the same origin hub; a count of one identifies the second-highest distinct cost.
