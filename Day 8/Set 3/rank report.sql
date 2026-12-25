@@ -1,6 +1,4 @@
-USE RetailDB;
-
--- SAMPLE SALES DATA
+USE RetailDB
 INSERT INTO Orders
 (order_id, customer_id, order_date, total_amount)
 VALUES
